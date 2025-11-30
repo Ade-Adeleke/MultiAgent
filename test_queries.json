@@ -1,0 +1,94 @@
+{
+  "test_queries": [
+    {
+      "id": 1,
+      "query": "How do I reset my password?",
+      "expected_intent": "IT",
+      "category": "password_reset"
+    },
+    {
+      "id": 2,
+      "query": "What's our vacation policy and how many days do I get?",
+      "expected_intent": "HR",
+      "category": "leave_policy"
+    },
+    {
+      "id": 3,
+      "query": "How do I submit an expense report for my business trip?",
+      "expected_intent": "FINANCE",
+      "category": "expense_reporting"
+    },
+    {
+      "id": 4,
+      "query": "My laptop won't connect to the company WiFi",
+      "expected_intent": "IT",
+      "category": "network_connectivity"
+    },
+    {
+      "id": 5,
+      "query": "What health insurance options are available?",
+      "expected_intent": "HR",
+      "category": "benefits"
+    },
+    {
+      "id": 6,
+      "query": "What's the approval process for purchases over $5000?",
+      "expected_intent": "FINANCE",
+      "category": "procurement"
+    },
+    {
+      "id": 7,
+      "query": "I can't access the shared drive, getting permission denied",
+      "expected_intent": "IT",
+      "category": "access_control"
+    },
+    {
+      "id": 8,
+      "query": "When is the next performance review cycle?",
+      "expected_intent": "HR",
+      "category": "performance_management"
+    },
+    {
+      "id": 9,
+      "query": "How do I set up direct deposit for my paycheck?",
+      "expected_intent": "FINANCE",
+      "category": "payroll"
+    },
+    {
+      "id": 10,
+      "query": "What's the process for onboarding new employees?",
+      "expected_intent": "HR",
+      "category": "onboarding"
+    },
+    {
+      "id": 11,
+      "query": "My computer is running very slowly, what should I do?",
+      "expected_intent": "IT",
+      "category": "performance_issues"
+    },
+    {
+      "id": 12,
+      "query": "What are the budget allocation deadlines for next quarter?",
+      "expected_intent": "FINANCE",
+      "category": "budget_planning"
+    },
+    {
+      "id": 13,
+      "query": "How do I request time off for a family emergency?",
+      "expected_intent": "HR",
+      "category": "emergency_leave"
+    },
+    {
+      "id": 14,
+      "query": "I think I received a phishing email, what should I do?",
+      "expected_intent": "IT",
+      "category": "security_incident"
+    },
+    {
+      "id": 15,
+      "query": "What's the company's policy on remote work?",
+      "expected_intent": "HR",
+      "category": "work_policy"
+    }
+  ]
+}
